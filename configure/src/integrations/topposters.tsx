@@ -39,7 +39,7 @@ export default function TopPosters() {
 
         setIsChecking(true);
         try {
-            const response = await fetch(`https://api.top-streaming.stream/auth/verify/${key}`);
+            const response = await fetch(`https://api.top-posters.com/auth/verify/${key}`);
             const data = await response.json();
 
             if (!data || !data.valid) {
@@ -101,7 +101,7 @@ export default function TopPosters() {
                     <Label htmlFor="topposterskey">
                         Top Posters API Key (get it from{" "}
                         <a
-                            href="https://api.top-streaming.stream"
+                            href="https://top-posters.com/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-primary hover:underline"

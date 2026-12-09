@@ -31,7 +31,7 @@ function getThumbnailUrl(stillPath, hideEpisodeThumbnails, topposterskey = null,
     const blur = toppostersConfig?.thumbnailBlur ? 'true' : 'false';
 
     // Format: /{api_key}/{id_type}/thumbnail/{media_id}/S{season}E{episode}.jpg
-    let url = `https://api.top-streaming.stream/${topposterskey}/tmdb/thumbnail/series-${tmdbId}/S${season}E${episode}.jpg`;
+    let url = `https://api.top-posters.com/${topposterskey}/tmdb/thumbnail/series-${tmdbId}/S${season}E${episode}.jpg`;
 
     // Add query parameters
     const params = new URLSearchParams();
