@@ -291,7 +291,7 @@ function getRpdbMedia(type, id, language, rpdbkey, mediaType) {
 }
 
 function getTopPostersUrl(type, id, topposterskey, toppostersConfig = {}, language = 'en-US') {
-  // TopPoster format: https://api.top-streaming.stream/{api_key}/{source}/{poster_type}/{id}.jpg
+  // TopPoster format: https://api.top-posters.com/{api_key}/{source}/{poster_type}/{id}.jpg
   // TMDB requires prefix: movie-155 or series-1399
 
   const prefix = type === 'movie' ? 'movie-' : 'series-';
@@ -312,7 +312,7 @@ function getTopPostersUrl(type, id, topposterskey, toppostersConfig = {}, langua
   }
 
   const queryString = params.toString();
-  const baseUrl = `https://api.top-streaming.stream/${topposterskey}/tmdb/${posterType}/${prefix}${id}.jpg`;
+  const baseUrl = `https://api.top-posters.com/${topposterskey}/tmdb/${posterType}/${prefix}${id}.jpg`;
 
   return queryString ? `${baseUrl}?${queryString}` : baseUrl;
 }
